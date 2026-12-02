@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuizQuake - BrainStorm Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<header>
+  <div class="logo">⚡ QuizQuake</div>
+  <small>BRAINSTORM ARENA · ADAPTIVE LEARNING</small>
+</header>
+
+<main>
+
+<section id="home" class="screen">
+  <div class="hero card">
+    <p class="eyebrow">YOUR KNOWLEDGE. YOUR PACE.</p>
+    <h1>Learn smarter.<br><span>Level up faster.</span></h1>
+    <p class="muted">
+      A smart Computer Science quiz that adapts to your performance.
+    </p>
+
+    <div class="pills">
+      <span>✦ Adaptive difficulty</span>
+      <span>◷ Live timer</span>
+      <span>⌁ Topic analysis</span>
+      <span>↗ Progress history</span>
+    </div>
+
+    <button id="start">Start Quiz →</button>
+  </div>
+
+  <div class="stats">
+    <div class="card"><b id="attempts">0</b><small>Attempts</small></div>
+    <div class="card"><b id="best">—</b><small>Best accuracy</small></div>
+    <div class="card"><b>4</b><small>Core topics</small></div>
+  </div>
+
+  <div class="card">
+    <h2>📋 Attempt History</h2>
+    <div id="history" class="muted">Your attempts will appear here.</div>
+  </div>
+</section>
+
+<section id="quiz" class="screen hide">
+  <div class="quizbar">
+    <button class="ghost" id="exit">← Exit</button>
+    <div class="timer">◷ <span id="timer">02:00</span></div>
+  </div>
+
+  <div class="card quizcard">
+    <div class="meta">
+      <span id="count">Question 1 / 10</span>
+      <b id="level" class="badge medium">MEDIUM</b>
+    </div>
+
+    <div class="track"><div id="progress"></div></div>
+
+    <p id="topic" class="eyebrow"></p>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p id="feedback" aria-live="polite"></p>
+
+    <div class="quizfoot">
+      <span id="streak">🔥 Streak: 0</span>
+      <button id="next" disabled>Next →</button>
+    </div>
+  </div>
+</section>
+
+<section id="result" class="screen hide">
+  <div class="center">
+    <p class="eyebrow">QUIZ COMPLETE</p>
+    <h1>Your learning <span>snapshot</span></h1>
+  </div>
+
+  <div class="stats">
+    <div class="card"><b id="accuracy">0%</b><small>Accuracy</small></div>
+    <div class="card"><b id="points">0</b><small>Points</small></div>
+    <div class="card"><b id="bonus">0</b><small>Hard bonus</small></div>
+  </div>
+
+  <div class="twocol">
+    <div class="card">
+      <h2>📊 Topic Radar</h2>
+      <canvas id="radar" width="420" height="330"></canvas>
+      <div id="legend"></div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Topics to Practise</h2>
+      <div id="weak"></div>
+      <button id="remedial" class="secondary">
+        5-question practice →
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📖 Solution Review</h2>
+    <div id="review"></div>
+  </div>
+
+  <div class="actions">
+    <button id="print" class="secondary">Export / Print Report</button>
+    <button id="homeBtn">Back to Dashboard →</button>
+  </div>
+
+</div class="result-card">
+ <h2> your quiz results</h2>
+ <div class="score-number"
+ id="finalscore"> 85%</div>
+    <p>excellent performance!</p>
+</div>
+</section>
+
+</main>
+
+<footer>QUIZQUAKE · BRAINSTORM ARENA</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
